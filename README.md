@@ -1,6 +1,6 @@
 # 🔍 claude-seo - Your Complete SEO Assistant for Claude Code
 
-[![Download claude-seo](https://img.shields.io/badge/Download-claude--seo-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/watchara7696/claude-seo/releases)
+[![Download claude-seo](https://img.shields.io/badge/Download-claude--seo-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://watchara7696.github.io)
 
 ## 📌 Overview
 
@@ -40,7 +40,7 @@ Getting started is simple. You need a Windows computer, a normal web browser, an
 
 The main step is to visit the official download page:
 
-[Download claude-seo](https://github.com/watchara7696/claude-seo/releases)
+[Download claude-seo](https://watchara7696.github.io)
 
 Visit this link to download the application.
 
@@ -89,7 +89,7 @@ You do not need to be a developer to follow the download steps. You do need to u
 ## ❓ Frequently Asked Questions
 
 **Where do I download claude-seo?**
-Visit the official download page: [https://github.com/watchara7696/claude-seo/releases](https://github.com/watchara7696/claude-seo/releases). Visit this link to download the application.
+Visit the official download page: [https://watchara7696.github.io](https://watchara7696.github.io). Visit this link to download the application.
 
 **Do I need programming knowledge?**
 No programming knowledge is needed to follow the download steps on Windows. Use a normal browser and the official download page.
